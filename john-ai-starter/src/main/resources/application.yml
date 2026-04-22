@@ -1,0 +1,19 @@
+server:
+  port: 8080
+
+# 联调：关闭通义千问联网调时保持 false，仅使用 StubChatModel
+spring:
+  ai:
+    dashscope:
+      chat:
+        enabled: false
+    mcp:
+      client:
+        enabled: false
+
+johnai:
+  system-prompt: "You are a helpful assistant for the John-AI DDD scaffold."
+
+logging:
+  level:
+    com.johnai: INFO
